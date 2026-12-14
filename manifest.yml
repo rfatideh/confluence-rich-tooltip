@@ -1,0 +1,58 @@
+modules:
+  macro:
+    - key: rich-tooltip
+      resource: main
+      render: native
+      title:
+        i18n: macro.title
+      description:
+        i18n: macro.description
+      layout: inline
+      icon: resource:icons;rich-tooltip.svg
+      category: text-formatting
+      config:
+        title:
+          i18n: settings.title
+        resource: config
+        render: native
+        viewportSize: large
+        openOnInsert: true
+        # Added to Confluence search; summary is the details as one line of plain text.
+        parameters:
+          - identifier: label
+            type: string
+            indexing:
+              enabled: true
+          - identifier: hint
+            type: string
+            indexing:
+              enabled: true
+          - identifier: summary
+            type: string
+            indexing:
+              enabled: true
+      adfExport:
+        function: export-tooltip
+  function:
+    - key: export-tooltip
+      handler: index.exportTooltip
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+  - key: config
+    path: src/frontend/config.jsx
+  - key: icons
+    path: static
+translations:
+  resources:
+    - key: en-US
+      path: locales/en-US.json
+  fallback:
+    default: en-US
+permissions:
+  # No Confluence API access, storage or outside traffic: the details live in the macro's own settings.
+  scopes: []
+app:
+  runtime:
+    name: nodejs26.x
+  id: ari:cloud:ecosystem::app/4c22d718-4529-41f7-bb26-6b20f061c3fb

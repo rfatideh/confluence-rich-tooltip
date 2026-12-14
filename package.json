@@ -1,0 +1,33 @@
+{
+  "name": "confluence-rich-tooltip",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rich Tooltip for Confluence Cloud: inline tooltips with plain hover text and formatted details on click (Forge app)",
+  "license": "MIT",
+  "author": "Reza Fatideh <r.fatideh@gmail.com>",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "biome check .",
+    "fix": "biome check --write .",
+    "forge": "npx --yes @forge/cli@16.1.0"
+  },
+  "dependencies": {
+    "@forge/bridge": "7.5.0",
+    "@forge/react": "12.6.1",
+    "react": "18.3.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "prosemirror-view": "1.44.4",
+    "css-what": "8.1.0",
+    "glob": "15.0.3",
+    "minimatch": "11.0.13"
+  }
+}

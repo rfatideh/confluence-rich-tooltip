@@ -1,0 +1,43 @@
+name: Bug report
+description: Something in Rich Tooltip doesn't work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please report security problems privately, as described in SECURITY.md, not here.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Insert a tooltip in a table cell
+        2. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      multiple: true
+      options:
+        - Viewing a page
+        - Editing a page
+        - Settings dialog
+        - PDF or Word export
+        - Search
+        - Mobile app
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or recording

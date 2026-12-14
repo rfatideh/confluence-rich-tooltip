@@ -1,0 +1,22 @@
+{
+  "macro": {
+    "title": "Rich Tooltip",
+    "description": "A word or icon that shows a short hint on hover and opens formatted details on click."
+  },
+  "tooltip": {
+    "iconName": "More information",
+    "clickHint": "Click for details",
+    "detailsFor": "Details for {{label}}"
+  },
+  "settings": {
+    "title": "Rich Tooltip",
+    "loading": "Loading…",
+    "label": "Text shown on the page (empty: info icon)",
+    "hint": "Hover text, plain",
+    "details": "Details shown on click (empty: hover only)",
+    "showClickHint": "Add “Click for details” to the hover text (when there are details)",
+    "cancel": "Cancel",
+    "save": "Save",
+    "detailsNotEditable": "These details contain elements this editor can’t show, such as a table. They stay as they are when you save."
+  }
+}
