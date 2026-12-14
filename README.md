@@ -108,7 +108,7 @@ Add a file such as `locales/de-DE.json` with the same keys as `en-US.json`, and 
 ## License, terms and privacy
 
 - **Source code:** [MIT License](LICENSE). Atlassian's Forge packages, installed from npm, stay under Atlassian's own terms.
-- **Using the app from the Atlassian Marketplace:** Atlassian's standard [customizable end-user agreement](https://developer.atlassian.com/platform/marketplace/list-customizable-end-user-agreement/).
+- **Using the app from the Atlassian Marketplace:** the [Bonterms Standard End User Agreement](https://www.atlassian.com/licensing/marketplace/end-user-agreement-v1), which Atlassian offers as the standard agreement for Marketplace apps, with no extra provider terms.
 - **Privacy:** [PRIVACY.md](PRIVACY.md). The app stores and sends nothing; tooltip content stays in your Confluence pages.
 - **Security:** [SECURITY.md](SECURITY.md).
 - **Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
