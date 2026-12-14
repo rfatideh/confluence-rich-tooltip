@@ -9,6 +9,11 @@ updates:
         patterns: ["@forge/*"]
       dev-tools:
         dependency-type: development
+    # @forge/react renders through react-reconciler 0.29, which crashes on React 19.
+    # Remove once @forge/react supports a newer React.
+    ignore:
+      - dependency-name: react
+        update-types: ["version-update:semver-major"]
     open-pull-requests-limit: 5
   - package-ecosystem: github-actions
     directory: /

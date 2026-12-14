@@ -1,5 +1,6 @@
 # Rich Tooltip
 
+[![CI](https://github.com/rfatideh/confluence-rich-tooltip/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rfatideh/confluence-rich-tooltip/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Inline tooltips for Confluence Cloud. Put a word or an info icon anywhere in a sentence, a table cell or an expand: hovering shows a short hint, and clicking opens formatted details with lists, links and even tables.
