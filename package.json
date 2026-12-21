@@ -16,8 +16,8 @@
     "forge": "npx --yes @forge/cli@16.1.0"
   },
   "dependencies": {
-    "@forge/bridge": "7.5.0",
-    "@forge/react": "12.6.1",
+    "@forge/bridge": "7.5.1",
+    "@forge/react": "12.6.2",
     "react": "18.3.1"
   },
   "devDependencies": {
